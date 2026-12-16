@@ -11,8 +11,8 @@ On this executor, GUI objects do not deliver their events (`MouseButton1Click`, 
 | Button clicks | Own hit test under the cursor | Working |
 | Menu opening on hover | Cursor position polling | Working |
 | Keybinds, including toggles | Fallback for reading typed text | Working |
-| Command search | Built from key presses | Not yet tested |
-| Running commands with Enter | Built from key presses | Not yet tested |
+| Command search | Built from key presses | Working |
+| Running commands with Enter | Built from key presses | Working |
 
 ## Usage
 
